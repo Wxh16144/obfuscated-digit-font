@@ -18,6 +18,7 @@
   "exports": {
     ".": {
       "require": "./dist/index.mjs",
+      "default": "./dist/index.mjs",
       "types": "./dist/index.d.ts"
     }
   },
