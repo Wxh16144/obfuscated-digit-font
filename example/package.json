@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "scripts": {
+    "gen:css": "bun run genCSS.ts",
+    "start": "bun run build.ts"
+  },
+  "dependencies": {
+    "digit-font": "workspace:*",
+    "tmp": "^0.2.5",
+    "fs-extra": "^11.3.4"
+  }
+}
