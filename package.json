@@ -1,6 +1,6 @@
 {
   "name": "digit-font",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "A tool to generate obfuscated digit fonts and encode/decode digit strings (maps 0-9 to custom digits)",
   "type": "commonjs",
   "keywords": [
